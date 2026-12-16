@@ -1,0 +1,39 @@
+===============================================================
+  TV NAZORAT  —  Klinika televizorlari nazorat tizimi
+  Versiya: 1.3.5  (aktivatsiya himoyasi bilan)
+===============================================================
+
+BU NIMA?
+--------
+TV Nazorat — klinikadagi Android televizorlarni (DMED navbat
+ilovasi ko'rsatiladigan) bir joydan kuzatish va boshqarish
+dasturi. "Reklama" funksiyasi orqali barcha TV larga bir vaqtda
+rasm/video chiqarib, so'ng avtomatik DMED ilovaga qaytaradi.
+
+O'RNATISH
+---------
+1. TVNazorat-Setup-1.3.5.exe ni oching.
+2. "Ha / Yes" bosib administrator ruxsatini bering (UAC).
+3. O'rnatish tugagach dastur Windows bilan birga doimiy ishlaydigan
+   xizmat sifatida ro'yxatdan o'tadi.
+
+AKTIVATSIYA (MUHIM)
+-------------------
+Dastur AKTIVATSIYA KALITIsiz ishlamaydi.
+1. Brauzerda http://localhost:8090 ni oching.
+2. Aktivatsiya ekranida "Kompyuter ID" ko'rinadi.
+3. Shu ID ni dastur egasiga yuboring va undan kalit oling.
+4. Kalitni kiriting — dastur ochiladi va sozlash boshlanadi.
+
+KIRISH
+------
+O'rnatilgan kompyuterda:  http://localhost:8090
+Boshqa kompyuterdan:      http://<server-IP>:8090
+
+TALABLAR
+--------
+- Windows 10 / 11 (64-bit)
+- TV lar va kompyuter bitta lokal tarmoqda (Wi-Fi/LAN)
+- Administrator huquqi (o'rnatish uchun)
+
+===============================================================
