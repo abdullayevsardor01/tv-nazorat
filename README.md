@@ -19,7 +19,7 @@ Bitta Windows kompyuter **server** bo'ladi va doimiy fon xizmati sifatida ishlay
 ## ✨ Nima qila oladi
 
 - **Doimiy nazorat** — har bir TV yoniqmi, tarmoqdami, kerakli ilova ekrandami. Kompyuter yonganda o'zi ishga tushadi, oyna yopilsa ham fon­da davom etadi.
-- **O'zini tuzatish** — ilova yopilsa qayta ochadi, ekran o'chsa uyg'otadi, rejali vaqtda ilovani qayta ishga tushiradi.
+- **O'zini tuzatish** — ilovadan chiqilsa 10 soniya ichida qaytaradi (pult ko'p ishlatilayotgan bo'lsa 5 daqiqa kutadi), ekran o'chsa uyg'otadi, rejali vaqtda ilovani qayta ishga tushiradi.
 - **📺 Reklama (broadcast)** — barcha (yoki tanlangan) TVlarga bir vaqtda rasm/video chiqaradi, belgilangan vaqt tugagach har bir TV avtomatik asosiy ilovaga qaytadi.
 - **IP o'zgarishiga chidamli** — TVning IP manzili o'zgarsa, dastur uni MAC manzili bo'yicha qayta topadi.
 - **Hisobot** — har bir TV ish vaqtining necha foizida tarmoqda va to'g'ri ishlaganini ko'rsatadi, Excelga yuklab olish mumkin.
@@ -81,7 +81,7 @@ Kalit **RSA raqamli imzo** bilan himoyalangan va faqat dastur egasi yasay oladi.
 
 ## 💾 O'rnatish
 
-**⬇️ Yuklab olish:** [TVNazorat-Setup-1.3.5.exe](https://github.com/abdullayevsardor01/tv-nazorat/raw/main/TVNazorat-Setup-1.3.5.exe) (versiya 1.3.5, 10 MB)
+**⬇️ Yuklab olish:** [TVNazorat-Setup-1.4.0.exe](https://github.com/abdullayevsardor01/tv-nazorat/raw/main/TVNazorat-Setup-1.4.0.exe) (versiya 1.4.0, 10 MB)
 
 Qisqa o'rnatish yo'riqnomasi: **[ORNATISH.txt](ORNATISH.txt)**
 

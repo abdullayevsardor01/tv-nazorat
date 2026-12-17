@@ -11,7 +11,7 @@ ekran o'chsa uyg'otadi, belgilangan vaqtda ilovani yangilab turadi.
 
 ## O'rnatish
 
-1. `TVNazorat-Setup-1.3.5.exe` ni ishga tushiring.
+1. `TVNazorat-Setup-1.4.0.exe` ni ishga tushiring.
 2. Windows ko'k oynada **"Windows protected your PC"** deb ogohlantiradi. Sabab: dasturda pullik raqamli imzo
    (code signing) yo'q. **More info → Run anyway** (Подробнее → Выполнить в любом случае) ni bosing.
    Faylni faqat o'zingiz ishongan odamdan oling.
@@ -42,7 +42,35 @@ Har bir TV uchun profil tanlanadi:
 2. Dasturchi sozlamalari → **USB debugging** ni yoqing ("Network debugging / Сетевая отладка" bo'lsa, uni ham).
 3. 20–30 soniyada TV ekranida savol chiqadi: **Always allow** ni belgilab, OK ni bosing.
 
-ADB ochilmagan TVda dastur faqat uning tarmoqda bor-yo'qligini ko'radi, boshqara olmaydi. Istisno: Google TV (pastda).
+ADB ochilmagan TVda dastur faqat uning tarmoqda bor-yo'qligini ko'radi, boshqara olmaydi. Istisno: Google TV va CVTE TVlar (pastda).
+
+## DMED'ga o'zi qaytishi va holat belgilari
+
+| Belgi | Ma'nosi |
+|---|---|
+| 🟢 **DMED ishlayapti** | TV yoniq, DMED ekranda |
+| 🟡 **DMED ochilmagan** | TV yoniq, lekin ekranda bosh ekran yoki boshqa ilova |
+| 🟠 **Ekran o'chiq**, **DMED ustida oyna** | TV uxlagan yoki ilova ustiga oyna chiqqan |
+| 🔴 **Tarmoqda yo'q** | TV o'chirilgan, tok yoki tarmoq yo'q |
+
+(DMED o'rnida Sozlamalarda yozilgan ilova nomi chiqadi. Telegram botda ham shu belgilar.)
+
+* Ish vaqtida DMED'dan chiqilsa, TV **10 soniya ichida** DMED'ga qaytariladi.
+* Bir daqiqada pultning 5 va undan ko'p tugmasi bosilsa, dastur TVdan kimdir foydalanyapti deb biladi va oxirgi bosishdan
+  keyin **5 daqiqa** kutadi. Kartada qaysi vaqtda qaytishi yoziladi. Darhol qaytarish: **DMEDga qaytarish** tugmasi.
+* Ekran o'chsa, shu zahoti uyg'otiladi. TV o'zini "harakatsiz" deb o'chirmasligi uchun har 5 daqiqada ko'rinmas tugma yuboriladi.
+* O'chirish: **Sozlamalar → Ilovadan chiqilsa, 10 soniya ichida avtomatik qaytarish**.
+
+**ADB yopiq CVTE TVlar.** Bunday TV ekranida qaysi ilova turganini **aytmaydi**, pult bosilganini ham bildirmaydi. Shuning uchun:
+
+* "DMED ishlayapti" — dastur DMED'ni ochgan, TV buni tasdiqlagan va TV shundan beri o'chmagan degani. Kimdir TVning o'z pulti
+  bilan chiqib ketsa, dastur buni ko'rmaydi.
+* Shu sabab DMED har 20 daqiqada qayta oldinga chiqariladi (Sozlamalarda o'zgartiriladi, 0 — o'chiq). Juda qisqa qo'ymang:
+  har safar DMED server bilan bir lahza qayta ulanadi.
+* TV yonganda, kun boshida va dasturdagi Pult bilan DMED'dan chiqilganda 10 soniyalik qoida bu TVlarda ham ishlaydi.
+* Har 3 soatda ovoz bir marta +/− qilinadi (ekranda ovoz chizig'i bir lahza ko'rinadi): 4 soatlik avto-o'chishga qarshi.
+* O'chib qolgan CVTE TV tarmoqdan yonmasligi mumkin, pult kerak bo'ladi.
+* Bunday TVda USB debugging yoqilsa, dastur buni bir daqiqada o'zi sezadi va TV ekranida ruxsat so'raydi. Shundan keyin hammasi aniq ishlaydi.
 
 ## Google TV'ni ADB'siz ulash
 
